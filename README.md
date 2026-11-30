@@ -1,8 +1,14 @@
-# ✨ Style & Aesthetics
+<img src="./style.png" alt="Style & Aesthetics" width="100%">
 
-*Curated by Rebecca Orlov, founder of Epic Playdate.*
+<p align="center">
+  <em>Curated by Rebecca Orlov, founder of Epic Playdate.</em>
+</p>
 
-A growing collection of creative resources exploring art direction, visual expression, motion, animation and immersive digital experiences. For creative minds, not just coders.
+<p align="center">
+  A growing collection of creative resources exploring art direction, visual expression, motion, animation and immersive digital experiences. For creative minds, not just coders.
+</p>
+
+
 
 ## Visual Inspiration & Art Direction
 
