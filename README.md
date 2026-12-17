@@ -16,6 +16,7 @@
 - [Radiant](https://github.com/pbakaus/radiant) — Generative shader art.
 - [ShaderGradient](https://github.com/ruucm/shadergradient) — Beautiful animated gradients.
 - [Liquid Logo](https://github.com/collidingScopes/liquid-logo) — Liquid-metal logo effects.
+- [Awesome Stock Resources](https://github.com/neutraltone/awesome-stock-resources) — A curated collection of stock imagery, icons, audio and other creative assets.
 
 ## Motion & Animation
 
@@ -25,6 +26,8 @@
 - [Design Motion Principles](https://github.com/kylezantos/design-motion-principles) — Motion design principles.
 - [Motion.dev Animation Skills](https://github.com/199-biotechnologies/motion-dev-animations-skill) — Interactive motion guidance.
 - [KLIK Animation Skills](https://github.com/t3knobox/klik-anim-skill-creation) — Animation and motion graphics techniques.
+- [Motion](https://github.com/motiondivision/motion) — Animation for React and JavaScript interfaces.
+- [Motion UI Design](https://github.com/fliptheweb/motion-ui-design) — A curated guide to interface animation tools, examples and reading.
 
 ## Immersive & Interactive Experiences
 
